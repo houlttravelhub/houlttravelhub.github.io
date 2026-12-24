@@ -1,0 +1,1 @@
+self.oninstall=e=>e.waitUntil(caches.open('hoult1').then(c=>c.addAll(['./','./app.js','./manifest.webmanifest','./icon.png'])));self.onfetch=e=>e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))
